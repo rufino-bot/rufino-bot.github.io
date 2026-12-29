@@ -15,6 +15,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 <script src="lang.js"></script>
+<script src="motion.js"></script>
 </head>
 <body>
 
@@ -41,9 +42,9 @@
         </ul>
       </div>
     </div>
-    <figure>
-      <figcaption>Tempo de um processo crítico de verificação de itens, usado por transportadoras</figcaption>
-      <p class="bar before"><b>~15 s</b> <span>antes</span></p>
+    <figure class="race">
+      <figcaption>Tempo de um processo crítico de verificação de itens, usado por transportadoras. <span class="live">As barras crescem em tempo real.</span></figcaption>
+      <p class="bar before"><b>~15 s</b> <span>antes</span><span class="fill" aria-hidden="true"><b>~15 s</b> <span>antes</span></span></p>
       <p class="bar after"><i></i><b>~400 ms</b> <span>depois (−97%)</span></p>
     </figure>
   </header>
@@ -84,6 +85,21 @@
         <article>
           <h3>Rastru: Sistema de Rastreamento de Produção (MES)</h3>
           <p class="meta">TCC · jul. 2026 – atual · <a href="https://github.com/rufino-bot/rastru">github.com/rufino-bot/rastru</a></p>
+          <figure class="lot">
+            <figcaption>O lote se divide entre os setores, e a soma sempre fecha</figcaption>
+            <div class="line" role="img" aria-label="Exemplo: um lote de 12 peças dividido entre A iniciar, Corte a Laser, Solda, Pintura e Expedição">
+              <div><b>A iniciar</b><span class="units"><i></i><i></i></span></div>
+              <div><b>Corte a Laser</b><span class="units"><i></i><i></i><i></i></span></div>
+              <div><b>Solda</b><span class="units"><i></i><i></i><i></i></span></div>
+              <div><b>Pintura</b><span class="units"><i></i><i></i></span></div>
+              <div><b>Expedição</b><span class="units"><i></i><i></i></span></div>
+            </div>
+            <div class="foot">
+              <span class="sum">2 + 3 + 3 + 2 + 2 = 12</span>
+              <span class="log">Exemplo com um lote de 12 peças</span>
+              <button type="button" hidden></button>
+            </div>
+          </figure>
           <ul>
             <li>Sistema fullstack que rastreia peças do pedido à expedição: BOM recursivo, setores de produção, separação de materiais, aferição de qualidade e expedição.</li>
             <li>ASP.NET Core Web API com Clean Architecture e SOLID, EF Core e SQL Server em VPS; autenticação JWT com refresh token rotacionado e 7 perfis de acesso.</li>
@@ -149,9 +165,9 @@
         </ul>
       </div>
     </div>
-    <figure>
-      <figcaption>Runtime of a critical item verification process used by transportation companies</figcaption>
-      <p class="bar before"><b>~15 s</b> <span>before</span></p>
+    <figure class="race">
+      <figcaption>Runtime of a critical item verification process used by transportation companies. <span class="live">The bars grow in real time.</span></figcaption>
+      <p class="bar before"><b>~15 s</b> <span>before</span><span class="fill" aria-hidden="true"><b>~15 s</b> <span>before</span></span></p>
       <p class="bar after"><i></i><b>~400 ms</b> <span>after (−97%)</span></p>
     </figure>
   </header>
@@ -192,6 +208,21 @@
         <article>
           <h3>Rastru: Production Tracking System (MES)</h3>
           <p class="meta">Capstone Project · Jul 2026 – Present · <a href="https://github.com/rufino-bot/rastru">github.com/rufino-bot/rastru</a></p>
+          <figure class="lot">
+            <figcaption>A lot splits across production stages, and the total always adds up</figcaption>
+            <div class="line" role="img" aria-label="Example: a lot of 12 parts split across To start, Laser cutting, Welding, Painting and Shipping">
+              <div><b>To start</b><span class="units"><i></i><i></i></span></div>
+              <div><b>Laser cutting</b><span class="units"><i></i><i></i><i></i></span></div>
+              <div><b>Welding</b><span class="units"><i></i><i></i><i></i></span></div>
+              <div><b>Painting</b><span class="units"><i></i><i></i></span></div>
+              <div><b>Shipping</b><span class="units"><i></i><i></i></span></div>
+            </div>
+            <div class="foot">
+              <span class="sum">2 + 3 + 3 + 2 + 2 = 12</span>
+              <span class="log">Example with a lot of 12 parts</span>
+              <button type="button" hidden></button>
+            </div>
+          </figure>
           <ul>
             <li>Full stack system that tracks parts from order to shipping: recursive Bill of Materials (BOM), production stages, material picking, quality inspection and shipping.</li>
             <li>ASP.NET Core Web API with Clean Architecture and SOLID, EF Core and SQL Server on a VPS; JWT authentication with rotating refresh tokens and 7 access roles.</li>
