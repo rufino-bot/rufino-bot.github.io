@@ -24,16 +24,13 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; 
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 
-/* O lang do <html> decide qual currículo aparece */
-html[lang="en"] [data-cv="pt"],
-html:not([lang="en"]) [data-cv="en"] { display: none; }
-
 /* Cabeçalho */
 header { background: var(--field); color: var(--on-field); padding: 20px var(--gutter) 48px; }
 header > *, main { max-width: 1120px; margin-inline: auto; }
 .actions { display: flex; justify-content: flex-end; gap: 8px; }
-button { min-height: 44px; padding: 0 16px; border: 2px solid var(--on-field); border-radius: 4px; background: none; color: inherit; font: 600 16px/1 Barlow, "Segoe UI", sans-serif; cursor: pointer; }
-button:hover { background: var(--on-field); color: var(--field); }
+button, .actions a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 2px solid var(--on-field); border-radius: 4px; background: none; color: inherit; font: 600 16px/1 Barlow, "Segoe UI", sans-serif; text-decoration: none; cursor: pointer; }
+[hidden] { display: none; }
+button:hover, .actions a:hover { background: var(--on-field); color: var(--field); }
 .intro { display: grid; grid-template-columns: 5fr 6fr; gap: 28px 56px; margin-top: 28px; }
 h1 { color: var(--name); font-size: clamp(40px, 4.8vw, 56px); line-height: 1; text-wrap: balance; }
 .role { font-size: 28px; font-weight: 600; margin-top: 16px; }

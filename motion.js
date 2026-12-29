@@ -31,7 +31,7 @@
   const STEP_MS = 950;
 
   function setupLot(figure) {
-    const text = TEXT[figure.closest('[data-cv]').dataset.cv];
+    const text = TEXT[document.documentElement.lang === 'en' ? 'en' : 'pt'];
     const stops = [...figure.querySelectorAll('.units')];
     const units = [...figure.querySelectorAll('.units i')];
     const sum = figure.querySelector('.sum');
@@ -102,6 +102,7 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    document.querySelector('[data-print]').addEventListener('click', () => window.print());
     if (still) return;
 
     // Cada animação começa quando aparece na tela, uma vez só
