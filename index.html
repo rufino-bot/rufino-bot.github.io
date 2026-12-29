@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Rufino, Desenvolvedor Fullstack .NET</title>
+<meta name="description" content="Currículo de Gabriel Rufino, Desenvolvedor Fullstack .NET com mais de 4 anos de experiência em logística e automação industrial. Resume available in English.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Gabriel Rufino, Desenvolvedor Fullstack .NET">
+<meta property="og:description" content="C#, ASP.NET Core, React, TypeScript e SQL Server. Currículo em português e inglês.">
+<meta property="og:url" content="https://rufino-bot.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231f3f77'/%3E%3Cpath d='M5 9h22v5H5zM5 18h5v5H5z' fill='%23ffffff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
+</head>
+<body>
+
+<!-- ==================== PORTUGUÊS ==================== -->
+<div data-cv="pt" lang="pt-BR">
+  <header>
+    <div class="actions">
+      <button type="button" data-set-lang="en" lang="en">English</button>
+      <button type="button" data-print>Salvar em PDF</button>
+    </div>
+    <div class="intro">
+      <div>
+        <h1>Gabriel Rufino Brandão dos Santos</h1>
+        <p class="role">Desenvolvedor Fullstack .NET</p>
+        <p class="stack">C# · ASP.NET Core · React · TypeScript · SQL Server</p>
+      </div>
+      <div>
+        <p class="summary">Desenvolvedor Fullstack .NET com mais de 4 anos de experiência em aplicações corporativas, APIs REST e soluções web para logística e automação industrial, com C#, ASP.NET Core, ASP.NET MVC, Blazor, Entity Framework Core e React. Atuo da documentação ao deploy em produção, com foco em performance, integração de sistemas (ERP, WMS, WCS) e código sustentável. Disponível para trabalho remoto e mudança de cidade.</p>
+        <ul class="contact">
+          <li>Ponta Grossa, PR</li>
+          <li><a href="mailto:gabrielrufino165@gmail.com">gabrielrufino165@gmail.com</a></li>
+          <li><a href="https://linkedin.com/in/rufino-grbds">linkedin.com/in/rufino-grbds</a></li>
+          <li><a href="https://github.com/rufino-bot">github.com/rufino-bot</a></li>
+        </ul>
+      </div>
+    </div>
+    <figure>
+      <figcaption>Tempo de um processo crítico de verificação de itens, usado por transportadoras</figcaption>
+      <p class="bar before"><b>~15 s</b> <span>antes</span></p>
+      <p class="bar after"><i></i><b>~400 ms</b> <span>depois (−97%)</span></p>
+    </figure>
+  </header>
+
+  <main>
+    <section class="figures" aria-label="API de integração em números">
+      <p class="lead">API de integração que desenvolvi do zero, em produção desde fev. 2026</p>
+      <p><b>+12 mil</b> operações de armazenagem e retirada</p>
+      <p><b>+14 mil</b> paletes movimentados</p>
+      <p><b>~2 milhões</b> de consultas de status</p>
+    </section>
+
+    <section>
+      <h2>Experiência profissional</h2>
+      <div>
+        <article>
+          <h3>Desenvolvedor Fullstack .NET</h3>
+          <p class="meta">Scheffer Logística e Automação · Ponta Grossa, PR · jul. 2022 – atual</p>
+          <ul>
+            <li>Reduzi de ~15 s para ~400 ms (−97%) o tempo de um processo crítico de verificação de itens usado por transportadoras, eliminando consultas N+1 e carga de dados desnecessária após mudança no modelo de dados.</li>
+            <li>Desenvolvi do zero a API REST de integração (EDI) para a troca de ERP de um cliente, da documentação ao deploy, sem quebrar serviços legados; desde fev. 2026, processou +12 mil operações de armazenagem e retirada (+14 mil paletes) e ~2 milhões de consultas de status.</li>
+            <li>Desenvolvo funcionalidades, integrações ERP/WMS/WCS, aplicações web (Blazor, ASP.NET Core, EF Core) e desktop (Windows Forms) para sistemas usados na operação diária de múltiplos clientes, e resolvo incidentes em produção.</li>
+            <li>Aplico Clean Code, SOLID, Injeção de Dependência e padrões como Repository e Factory, e participo do code review do framework core compartilhado entre os produtos (acesso a dados, ORM e comunicação com CLPs).</li>
+            <li>Uso o Codex no dia a dia em um fluxo spec → plano → implementação (qualidade e conformidade) → review da branch → PR, e escrevo testes automatizados com MSTest.</li>
+            <li>Participei da implementação inicial do primeiro pipeline de CI da empresa, no Azure DevOps.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Estagiário de Desenvolvimento</h3>
+          <p class="meta">Scheffer Logística e Automação · abr. – jun. 2022 · efetivado</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projetos</h2>
+      <div>
+        <article>
+          <h3>Rastru: Sistema de Rastreamento de Produção (MES)</h3>
+          <p class="meta">TCC · jul. 2026 – atual · <a href="https://github.com/rufino-bot/rastru">github.com/rufino-bot/rastru</a></p>
+          <ul>
+            <li>Sistema fullstack que rastreia peças do pedido à expedição: BOM recursivo, setores de produção, separação de materiais, aferição de qualidade e expedição.</li>
+            <li>ASP.NET Core Web API com Clean Architecture e SOLID, EF Core e SQL Server em VPS; autenticação JWT com refresh token rotacionado e 7 perfis de acesso.</li>
+            <li>Desenvolvido com TDD (xUnit e Vitest) e IA (Claude Code), no fluxo spec → plano → implementação → review da branch → PR.</li>
+            <li>Front-end mobile-first em React + TypeScript (Vite, Tailwind CSS) com visualizador 3D (three.js) e Docker Compose.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Messaging Framework (.NET)</h3>
+          <p class="meta">dez. 2025 · <a href="https://github.com/rufino-bot/abstracao-mensageria">github.com/rufino-bot/abstracao-mensageria</a></p>
+          <ul>
+            <li>Biblioteca .NET que abstrai o RabbitMQ via Injeção de Dependência, com Pub/Sub, retry e Dead Letter Queue (DLQ).</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Competências técnicas</h2>
+      <dl>
+        <div><dt>Back-end</dt><dd>C#, .NET, .NET Framework, ASP.NET Core Web API, ASP.NET MVC, Entity Framework Core (EF Core), LINQ, NHibernate, WCF, APIs REST, JWT</dd></div>
+        <div><dt>Front-end e desktop</dt><dd>React, TypeScript, JavaScript, Blazor, Windows Forms, HTML, CSS, Tailwind CSS, Vite</dd></div>
+        <div><dt>Banco de dados</dt><dd>Microsoft SQL Server, Oracle, SQL</dd></div>
+        <div><dt>Arquitetura</dt><dd>Clean Architecture, SOLID, Clean Code, Design Patterns (Repository, Factory), Injeção de Dependência (DI), arquitetura em camadas</dd></div>
+        <div><dt>Testes e IA</dt><dd>TDD, xUnit, MSTest, Vitest, Codex, Claude Code, desenvolvimento spec-driven</dd></div>
+        <div><dt>DevOps</dt><dd>Git, Azure DevOps (CI/CD), Docker e RabbitMQ (projetos pessoais)</dd></div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Formação e idiomas</h2>
+      <div>
+        <article>
+          <h3>Bacharelado em Ciência da Computação</h3>
+          <p class="meta">Universidade Tecnológica Federal do Paraná (UTFPR) · previsão: 2027</p>
+        </article>
+        <p><strong>Idiomas:</strong> português (nativo), inglês (avançado)</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- ==================== ENGLISH ==================== -->
+<div data-cv="en" lang="en">
+  <header>
+    <div class="actions">
+      <button type="button" data-set-lang="pt" lang="pt-BR">Português</button>
+      <button type="button" data-print>Save as PDF</button>
+    </div>
+    <div class="intro">
+      <div>
+        <h1>Gabriel Rufino Brandão dos Santos</h1>
+        <p class="role">Full Stack .NET Developer</p>
+        <p class="stack">C# · ASP.NET Core · React · TypeScript · SQL Server</p>
+      </div>
+      <div>
+        <p class="summary">Full Stack .NET Developer with 4+ years of experience building enterprise applications, REST APIs and web solutions for logistics and industrial automation, using C#, ASP.NET Core, ASP.NET MVC, Blazor, Entity Framework Core and React. I own work from documentation to production deployment, with a focus on performance, systems integration (ERP, WMS, WCS) and maintainable code. Open to remote work and relocation.</p>
+        <ul class="contact">
+          <li>Ponta Grossa, Brazil</li>
+          <li><a href="mailto:gabrielrufino165@gmail.com">gabrielrufino165@gmail.com</a></li>
+          <li><a href="https://linkedin.com/in/rufino-grbds">linkedin.com/in/rufino-grbds</a></li>
+          <li><a href="https://github.com/rufino-bot">github.com/rufino-bot</a></li>
+        </ul>
+      </div>
+    </div>
+    <figure>
+      <figcaption>Runtime of a critical item verification process used by transportation companies</figcaption>
+      <p class="bar before"><b>~15 s</b> <span>before</span></p>
+      <p class="bar after"><i></i><b>~400 ms</b> <span>after (−97%)</span></p>
+    </figure>
+  </header>
+
+  <main>
+    <section class="figures" aria-label="Integration API in numbers">
+      <p class="lead">Integration API I built from scratch, in production since Feb 2026</p>
+      <p><b>12K+</b> storage and retrieval operations</p>
+      <p><b>14K+</b> pallets moved</p>
+      <p><b>~2M</b> status checks</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div>
+        <article>
+          <h3>Full Stack .NET Developer</h3>
+          <p class="meta">Scheffer Logística e Automação · Ponta Grossa, Brazil · Jul 2022 – Present</p>
+          <ul>
+            <li>Cut the runtime of a critical item verification process used by transportation companies from ~15 s to ~400 ms (−97%), eliminating N+1 queries and unnecessary data loading after a data model change.</li>
+            <li>Built from scratch the REST integration API (EDI) for a client's ERP migration, from documentation to production, without breaking legacy services; since Feb 2026 it has handled 12K+ storage and retrieval operations (14K+ pallets) and ~2M status checks.</li>
+            <li>Develop features, ERP/WMS/WCS integrations, web applications (Blazor, ASP.NET Core, EF Core) and desktop applications (Windows Forms) for systems that support the daily operations of multiple customers, and troubleshoot production issues.</li>
+            <li>Apply Clean Code, SOLID, Dependency Injection and patterns such as Repository and Factory, and take part in code reviews of the core framework shared across products (data access, ORM and PLC communication).</li>
+            <li>Use Codex daily in a spec → plan → implementation (quality and compliance) → branch review → PR workflow, and write automated tests with MSTest.</li>
+            <li>Worked on the initial implementation of the company's first CI pipeline in Azure DevOps.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Software Development Intern</h3>
+          <p class="meta">Scheffer Logística e Automação · Apr – Jun 2022 · hired full-time</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div>
+        <article>
+          <h3>Rastru: Production Tracking System (MES)</h3>
+          <p class="meta">Capstone Project · Jul 2026 – Present · <a href="https://github.com/rufino-bot/rastru">github.com/rufino-bot/rastru</a></p>
+          <ul>
+            <li>Full stack system that tracks parts from order to shipping: recursive Bill of Materials (BOM), production stages, material picking, quality inspection and shipping.</li>
+            <li>ASP.NET Core Web API with Clean Architecture and SOLID, EF Core and SQL Server on a VPS; JWT authentication with rotating refresh tokens and 7 access roles.</li>
+            <li>Built with TDD (xUnit and Vitest) and AI (Claude Code), following a spec → plan → implementation → branch review → PR workflow.</li>
+            <li>Mobile-first front end in React + TypeScript (Vite, Tailwind CSS) with a 3D viewer (three.js) and Docker Compose.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Messaging Framework (.NET)</h3>
+          <p class="meta">Dec 2025 · <a href="https://github.com/rufino-bot/abstracao-mensageria">github.com/rufino-bot/abstracao-mensageria</a></p>
+          <ul>
+            <li>.NET library that abstracts RabbitMQ through Dependency Injection, with Pub/Sub, retry policies and Dead Letter Queues (DLQ).</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical skills</h2>
+      <dl>
+        <div><dt>Back end</dt><dd>C#, .NET, .NET Framework, ASP.NET Core Web API, ASP.NET MVC, Entity Framework Core (EF Core), LINQ, NHibernate, WCF, REST APIs, JWT</dd></div>
+        <div><dt>Front end and desktop</dt><dd>React, TypeScript, JavaScript, Blazor, Windows Forms, HTML, CSS, Tailwind CSS, Vite</dd></div>
+        <div><dt>Databases</dt><dd>Microsoft SQL Server, Oracle, SQL</dd></div>
+        <div><dt>Architecture</dt><dd>Clean Architecture, SOLID, Clean Code, Design Patterns (Repository, Factory), Dependency Injection (DI), layered architecture</dd></div>
+        <div><dt>Testing and AI</dt><dd>TDD, xUnit, MSTest, Vitest, Codex, Claude Code, spec-driven development</dd></div>
+        <div><dt>DevOps</dt><dd>Git, Azure DevOps (CI/CD), Docker and RabbitMQ (personal projects)</dd></div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Education and languages</h2>
+      <div>
+        <article>
+          <h3>B.S. in Computer Science</h3>
+          <p class="meta">Federal University of Technology – Paraná (UTFPR) · expected graduation: 2027</p>
+        </article>
+        <p><strong>Languages:</strong> Portuguese (native), English (advanced)</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+</body>
+</html>
